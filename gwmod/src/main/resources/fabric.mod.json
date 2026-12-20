@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "gwmod",
+  "version": "${version}",
+  "name": "Youcef's Giveaways",
+  "description": "Twitch-chat giveaways with 12 minigames. Viewers type !join <IGN>.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.gwmod.GwMod"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
